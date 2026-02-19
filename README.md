@@ -2,13 +2,6 @@
 
 A low-cost 2D CNC plotter built using recycled CD/DVD drive stepper motors and an Arduino Mega. The machine accepts G-code input and plots vector drawings on paper with a pen mounted on a servo-controlled Z-axis.
 
----
-
-## Demo
-
-> The plotter drawing a test image at ~4×4 cm print area.
-
-*(Add your photos/video here)*
 
 ---
 
@@ -35,7 +28,7 @@ A drawing is prepared in **Inkscape**, which exports it as G-code. That G-code i
 | Pen mount            | HDF (High-Density Fibre board) + spring mechanism |
 | Paper base           | Metallic sheet with magnets to hold paper    |
 
-**Print area:** ~4×4 cm (limited by the CD drive rail travel)
+
 
 ---
 
